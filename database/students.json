@@ -1,0 +1,20 @@
+[
+    {
+        "id": "0ef61510-7d0b-4ee3-b5d8-de262bed3b48",
+        "name": "Alibek",
+        "surname": "Aminboyev",
+        "profession": "IT"
+    },
+    {
+        "id": "2be508d5-c9ee-445b-9197-f398bd527a14",
+        "name": "Behruz",
+        "surname": "Komilov",
+        "profession": "Backend Developer"
+    },
+    {
+        "id": "3b52e836-6ae6-4daf-8fd2-08db2f99570b",
+        "name": "Sanjar",
+        "surname": "Hayitboyev",
+        "profession": "Full stack developer"
+    }
+]
